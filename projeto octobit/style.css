@@ -159,6 +159,28 @@ body {
     font-size: 19px;
   }
 
+  .equipe {
+    background-color: rgb(75, 16, 75);
+    color: white;
+    padding: 80px; 
+    text-align: center;
+  }
+
+  .membros {
+    display: flex; /* organiza os elementos filhos lado a lado */
+    justify-content: center;
+    gap: 50px; /* distancia membro/membro*/
+    margin-top: 40px; /* distancia do texto de cima dele */
+  }
+
+  .membro img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* evita distorcer a imagem, assim corta o excesso */
+    border-radius: 50%; /* pra deixar arredondado */
+    border: 2px solid white;
+  }
+
   .projetos {
     width: 100%;
     box-sizing: border-box;
